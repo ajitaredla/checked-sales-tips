@@ -56,6 +56,7 @@ If they ask why it matters, I would share one result from a similar company. For
 | Check the date, remove repeats, remove every company on the skip list | Simple rules | There is one right answer, so I don't need AI |
 | Open the source and check it says what the signal claims | AI | It has to read and understand |
 | Decide when the AI is not sure | A named reviewer, not the rep | The rep should only see checked signals |
+| Write a short note and a draft first message | AI, using only checked facts | It saves typing, and the rep edits it before sending |
 | Contact the company | Always a person | The rep owns the relationship |
 
 A GTM engineer would own the system. A sales leader would own how reps use it. Either one can switch it off.
@@ -72,7 +73,7 @@ Reps are asked to flag wrong signals after they receive them. I don't know if Zi
 
 - **Most important:** the share of signals reaching reps that are good.
 - **Also:** good signals lost, rep research time per company in each half, and the share of reps using it each week.
-- **Later:** meetings booked per company called.
+- **Later:** meetings booked per company called, then deals and customers who stay.
 - **Must not get worse:** rep trust (one 1-to-5 question, before and after launch), the share of companies with a good signal that reps call, and the cost per good signal including rep time.
 
 To compare fairly, I would split each rep's companies at random. Half get checked signals. Half get today's signals, which reps handle the way they do now. The simple rules run on the same signals too. Someone who doesn't know which half is which marks a sample from both, plus some signals the checker removed.
