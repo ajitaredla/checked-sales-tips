@@ -41,4 +41,4 @@ Part 1 only works if the signals are right. A bad signal sends a seller to the w
 
 **This won't show** whether Zip's own signals have this problem, or whether better signals lead to more meetings.
 
-How I test it: see [test-plan.md](test-plan.md). How Zip could use it: see [strategy.md](strategy.md). How I would build it: see [build-plan.md](build-plan.md).
+How I test it: see [test-plan.md](test-plan.md). How Zip could use it: see [strategy.md](strategy.md). How I would build it: see [build-plan.md](build-plan.md). The first version of the checker: see [checker](checker).

@@ -13,7 +13,7 @@ First, code removes repeats, so the same event is never checked twice. Then each
 
 | Gate | Question | Who does it |
 |---|---|---|
-| 1 | Is there a source link, and the real start, announcement or posting date? | Code. If the date is buried in the text, AI finds it. |
+| 1 | Is there a source link, and the real start, announcement or posting date? | Code. If the date is buried in the text, AI finds it. For public plans, AI always reads it from the page, because a tool gave me a wrong date in practice. |
 | 2 | Is it recent enough? | Code |
 | 3 | Is there no public sign that the company already uses Zip? | Code checks Zip's customer pages, runs the searches and collects job ads. AI reads what comes back. |
 | 4 | Does the source really show one of my three signals? | AI |
@@ -27,7 +27,7 @@ There are three answers:
 
 Code goes first because it is cheap and gives the same answer every time. I use AI only where something has to be read. The steps are fixed, so the AI never chooses what to do next. That makes mistakes easier to find.
 
-**The AI has to show its proof.** It copies the exact words it relied on, and code checks that those words are really in the saved source. If they aren't, the answer becomes "not sure". For gate 3, finding nothing is the good result, so the checker saves what it searched and when.
+**The AI has to show its proof.** When it says yes, it copies the exact words it relied on, and code checks that those words are really in the saved source. If they aren't, the answer becomes "not sure". For gate 3, finding nothing is the good result, so I keep the text I searched and the date.
 
 Inside Zip, gate 3 would do less work, because Salesforce already knows who the customers are. I need it in my test, because I can only see public signs.
 
@@ -50,6 +50,8 @@ This one is made up, to show what goes in and what comes out.
 3. I also build the simple rules to compare against: the link and date checks, Zip's customer pages, and a word match on job titles and news headlines. No AI. Both sides get the same signals and the same dates, so the comparison is fair.
 4. I run both on my practice signals, compare them with the marks I already have, and write down every mistake. AI helped make many of those marks, so a match is not proof.
 5. I improve both. Then I lock the simple rules, the checker's rules, the instructions to the AI and the AI model version before the real test.
+
+**Where this stands (December 27, 2026):** the first version of the script is in the [checker folder](checker). It does not open pages or search for Zip use by itself yet, so I collect that text first and put it in the table. It has not run on real signals yet. The retries and warnings for web pages, below, come with the daily tool.
 
 ## The biggest problem I hit
 
@@ -88,7 +90,7 @@ Then it goes around again. If a checking rule needs to change, I test the new ru
 - **No repeats:** each signal's ID is made from the company, the type of signal and the event, not the tool that found it. Running the script twice updates the same record. It never overwrites what a person marked.
 - **No silent failures:** if a source won't open, the script tries again, then says "not sure". If a tool is down or no signals arrive, I get a warning. Every run reports how many signals came in, passed, failed and were not checked.
 - **Nothing waits unseen:** every task for a person has a name and a due date. Late ones go on one daily list to the sales leader.
-- **Spending limit:** the script stops at a daily limit I set, warns me, and keeps the unchecked signals for the next run.
+- **Spending limit:** the script stops at a limit I set for each run, warns me, and keeps the unchecked signals for the next run.
 - **Web pages can't take over:** I tell the AI to treat what it reads as information only. It also has no way to send, save or delete anything itself, so a bad page could cause a wrong answer but not an action.
 - **Keys and passwords** stay out of the code and off GitHub.
 - **Little personal data:** for each person, Salesforce gets only the name, job title, start date and source link. Saved copies of sources stay private.
