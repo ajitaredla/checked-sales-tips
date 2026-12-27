@@ -4,30 +4,30 @@
 
 A public sign that a company may be changing how it buys:
 
-1. A new head of procurement
+1. A new senior procurement leader
 2. A public plan to change how the company buys
 3. A job ad for someone to choose or build new buying tools
 
 **A good signal passes all four checks:**
 
 - It is true at its source.
-- It is recent: 12 months for a new head of procurement, 90 days for the other two.
-- It is really about changing how the company buys.
-- Nothing public shows the company already uses Zip.
+- It is recent, counting back from the day I collect it: 12 months from the day a leader started or was announced, 90 days from the day a plan was announced or a job ad was posted. If I can't find that date, the signal is bad.
+- It really is one of the three signals above, not just a similar story.
+- Nothing public shows the company already uses Zip. I search the company name plus "Zip procurement" and check Zip's customer pages. This can't prove the company doesn't use Zip.
 
-Anything else is a bad signal.
+Anything else is a bad signal. If I can't open the source in a normal browser that day, the signal is bad. I save a copy of every source. The same event at the same company counts once. "Kept" means the checker passes it, before a person reviews it.
 
 ## The test
 
 This is a small pilot, not proof.
 
-1. **Practice.** Collect signals on 10 companies: Fortune 500 ranks 10, 60, 110 and so on, up to 460. I mark each signal good or bad by hand. If more than 80% of the signals are already good, I stop and report that the problem is small.
-2. **Build, then lock.** Write down the simple rules and build a first version of the checker, using only the 10 practice companies. Then freeze both.
-3. **Collect.** Use a standard tool to gather signals on 20 new companies: ranks 25, 50, 75 and so on, up to 500. Skip software and consulting companies and take the next one down.
-4. **Mark by hand.** Before the checker runs, I mark every signal good or bad, note whether I would call because of it, and time it. A second person marks 20 signals. If nobody can, I mark 20 again a week later without looking at my first answers, and say so.
-5. **Compare.** Put three lists side by side: all signals, simple rules only, and the AI checker. Time the checker plus a person's review. If more than 80% of all test signals are good, the guess is not supported. Count how many of the 20 companies have at least one good signal.
-
-If the 20 companies give fewer than 50 signals, the result is inconclusive.
+1. **Set up.** Before I start, write down the collection tool, its settings and the Fortune 500 year. Use the same ones all the way through. A collected signal is anything the tool labels as one of the three signals, before I judge it. Skip software and consulting companies and take the next unused one down. At rank 500, go up instead.
+2. **Practice.** Collect signals on 10 companies: ranks 10, 60, 110 and so on, up to 460. I mark each signal good or bad by hand. Practice is only for building. I don't judge the guess here.
+3. **Build, then lock.** Write down the simple rules and build a first version of the checker, using only the 10 practice companies. Then freeze both.
+4. **Collect.** Gather signals on 20 new companies: ranks 25, 50, 75 and so on, up to 500. If that gives fewer than 50 signals, add ranks 35, 85, 135 and so on, before marking anything.
+5. **Mark by hand.** Before the checker runs, I mark every signal good or bad and note whether I would call because of it. A second person marks 20 signals picked at random. If nobody can, I mark 20 again a week later without looking at my first answers, and say so. My first marks count. I report how often the two sets agree.
+6. **Compare.** Put three lists side by side: all signals, simple rules only, and the AI checker. Work out what share of all test signals are good. Count how many test companies have at least one good signal.
+7. **Time it fairly.** Take 20 extra signals I haven't seen, from companies not used above. Split them at random. Time 10 checked by hand, and 10 checked by the checker plus my review.
 
 ## I'm right if all four happen
 
@@ -36,16 +36,16 @@ If the 20 companies give fewer than 50 signals, the result is inconclusive.
 - The checker lets through fewer bad signals than the simple rules do.
 - The checker, plus a person's review, takes less time than checking by hand.
 
-If any one fails, the guess is not supported. I chose these limits; they are not an industry standard. I will publish every mistake and how uncertain the results are.
+This judges Part 2 only. First, fewer than 50 test signals, or fewer than 20 good ones, is inconclusive, whatever else happens. Otherwise, if any one of the four fails, or if more than 80% of the test signals were already good, Part 2 is not supported. The company count is for Part 1 and has no pass or fail. I chose these limits; they are not an industry standard. I will publish every mistake and how uncertain the results are.
 
 ## What this test can't show
 
 - Whether it leads to more meetings
-- Whether sellers would trust or use the brief. Zip's ad says AI already builds a prep doc for each meeting, so I test the checking, not the brief.
+- Whether sellers would trust or use the checked signals
 - Whether Zip's own signals have this problem
-- How long the work takes a Zip seller, because I timed myself
-- What happens beyond these 20 companies
+- How long the work takes a Zip seller, because I only time myself
+- What happens beyond the companies I test
 
 ## What happens next
 
-If the guess holds, I write the strategy and turn the checker into a small working tool. If it fails, I publish what I learned and change the idea.
+Before the test, I write the strategy. If Part 2 is supported, I turn the checker into a small working tool. If not, I publish what I learned and change the idea. If the result is inconclusive, I say so and don't build the tool yet.

@@ -1,4 +1,4 @@
-# Hypothesis: who Zip should call first, and why now
+# Hypothesis: who Zip could call first, and why now
 
 ## Part 1. Who to call, and why now
 
@@ -8,13 +8,13 @@
 
 **Why now:** I look for a recent public signal that the change has started:
 
-1. A new head of procurement (last 12 months)
+1. A new senior procurement leader (last 12 months)
 2. A public plan to change how the company buys (last 90 days)
 3. A job ad for someone to choose or build new buying tools (last 90 days)
 
-**Because** at least 6 of the 12 [Zip customer stories](https://zip.com/customers) I read clearly describe a company changing how it buys. Two of them mention a new head of procurement. Zip wrote those stories, so they show only companies that bought.
+**Because** at least 6 of the 12 [Zip customer stories](https://zip.com/customers) I read clearly describe a company changing how it buys. Two of them describe a senior procurement leader who joined and then pushed for change. Zip wrote those stories, so they show only companies that bought.
 
-**How to prove it:** Zip calls both groups the same way and compares meetings booked per company called. Only Zip can run that test. My pilot can only count how many of my 20 test companies show a good signal.
+**How to test it:** Zip calls both groups the same way and compares meetings booked per company called. Only Zip can run that test. My pilot can only count how many of my test companies show a good signal.
 
 **I'm wrong if** the companies with a signal do not book more meetings.
 
@@ -35,7 +35,9 @@ Part 1 only works if the signals are right. A bad signal sends a seller to the w
 - The checker lets through fewer bad signals than simple rules do.
 - The checker plus a person's review takes less time than checking by hand.
 
-**I'm wrong if** any one of those fails, or if more than 80% of the signals were already good. Fewer than 50 signals is inconclusive.
+**First, a size check:** fewer than 50 signals, or fewer than 20 good ones, is inconclusive, whatever else happens.
+
+**Otherwise, I'm wrong if** any one of the four fails, or if more than 80% of the signals were already good. This judges Part 2 only.
 
 **This won't show** whether Zip's own signals have this problem, or whether better signals lead to more meetings.
 
