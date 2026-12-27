@@ -13,9 +13,22 @@ A public sign that a company may be changing how it buys:
 - It is true at its source.
 - It is recent, counting back from the day I collect it: 12 months from the day a leader started or was announced, 90 days from the day a plan was announced or a job ad was posted. If I can't find that date, the signal is bad.
 - It really is one of the three signals above, not just a similar story.
-- Nothing public shows the company already uses Zip. I search the company name plus "Zip procurement" and check Zip's customer pages. This can't prove the company doesn't use Zip.
+- Nothing public shows the company already uses Zip. I search the company name plus "Zip procurement", check Zip's customer pages, and look in the company's own job ads for Zip named as a buying tool. This can't prove the company doesn't use Zip.
 
 Anything else is a bad signal. If I can't open the source in a normal browser that day, the signal is bad. I save a copy of every source. The same event at the same company counts once. "Kept" means the checker passes it, before a person reviews it. If the checker is not sure, that counts as not kept.
+
+## How I mark signals
+
+These are the rules I use when I mark a signal by hand. I wrote them after practicing on three companies. I may still improve them during practice, but I lock them before the real test.
+
+1. **Check for Zip first.** If a job ad names Zip as a buying tool, I treat the company as already using it, even if I can't be certain. The company stays in the test, and its signals count as bad.
+2. **Look at the work, not just the title.** A job ad counts only if the person will choose, set up or improve buying tools. Using a tool, or just buying things, doesn't count.
+3. **Which leaders count.** The head of procurement, or a vice president or higher who leads a major area of buying across the company, such as technology or services.
+4. **Leaders of buying tools count too.** Someone who leads the company's buying tools and processes counts, even if they are not a vice president.
+5. **It must include buying for the company itself,** such as software and services. A signal that is only about buying for customers, or buying parts for products, doesn't count.
+6. **Use the real date and the newest source.** I use the original start, announcement or posting date, not the day a tool or an updated page shows. An update on an old plan is not a new plan.
+
+If I still can't tell, the signal is bad.
 
 ## The test
 
@@ -23,7 +36,7 @@ This is a small pilot, not proof.
 
 1. **Set up.** Before I start, write down the collection tool, its settings and the Fortune 500 year. Use the same ones all the way through, with the tool's own filters turned on. A collected signal is anything the tool labels as one of the three signals, before I judge it. Skip software and consulting companies and take the next unused one down. At rank 500, go up instead.
 2. **Practice.** Collect signals on 10 companies: ranks 10, 60, 110 and so on, up to 460. I mark each signal good or bad by hand. Practice is only for building. I don't judge the guess here.
-3. **Build, then lock.** Write down the simple rules and build a first version of the checker, using only the 10 practice companies. Then freeze both.
+3. **Build, then lock.** Write down the simple rules and build a first version of the checker, using only the 10 practice companies. Then freeze both, along with my marking rules above.
 4. **Collect.** Gather signals on 20 new companies: ranks 25, 50, 75 and so on, up to 500. If that gives fewer than 50 signals, add ranks 35, 85, 135 and so on, before marking anything.
 5. **Mark by hand.** Before the checker runs, I mark every signal good or bad and note whether I would call because of it. A second person marks 20 signals picked at random. If nobody can, I mark 20 again a week later without looking at my first answers, and say so. My first marks count. I report how often the two sets agree.
 6. **Compare.** Put three lists side by side: all signals, simple rules only, and the AI checker. Work out what share of all test signals are good. Count how many test companies have at least one good signal. Record the cost per signal checked and per good signal.
