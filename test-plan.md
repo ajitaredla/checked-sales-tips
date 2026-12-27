@@ -15,18 +15,18 @@ A public sign that a company may be changing how it buys:
 - It really is one of the three signals above, not just a similar story.
 - Nothing public shows the company already uses Zip. I search the company name plus "Zip procurement" and check Zip's customer pages. This can't prove the company doesn't use Zip.
 
-Anything else is a bad signal. If I can't open the source in a normal browser that day, the signal is bad. I save a copy of every source. The same event at the same company counts once. "Kept" means the checker passes it, before a person reviews it.
+Anything else is a bad signal. If I can't open the source in a normal browser that day, the signal is bad. I save a copy of every source. The same event at the same company counts once. "Kept" means the checker passes it, before a person reviews it. If the checker is not sure, that counts as not kept.
 
 ## The test
 
 This is a small pilot, not proof.
 
-1. **Set up.** Before I start, write down the collection tool, its settings and the Fortune 500 year. Use the same ones all the way through. A collected signal is anything the tool labels as one of the three signals, before I judge it. Skip software and consulting companies and take the next unused one down. At rank 500, go up instead.
+1. **Set up.** Before I start, write down the collection tool, its settings and the Fortune 500 year. Use the same ones all the way through, with the tool's own filters turned on. A collected signal is anything the tool labels as one of the three signals, before I judge it. Skip software and consulting companies and take the next unused one down. At rank 500, go up instead.
 2. **Practice.** Collect signals on 10 companies: ranks 10, 60, 110 and so on, up to 460. I mark each signal good or bad by hand. Practice is only for building. I don't judge the guess here.
 3. **Build, then lock.** Write down the simple rules and build a first version of the checker, using only the 10 practice companies. Then freeze both.
 4. **Collect.** Gather signals on 20 new companies: ranks 25, 50, 75 and so on, up to 500. If that gives fewer than 50 signals, add ranks 35, 85, 135 and so on, before marking anything.
 5. **Mark by hand.** Before the checker runs, I mark every signal good or bad and note whether I would call because of it. A second person marks 20 signals picked at random. If nobody can, I mark 20 again a week later without looking at my first answers, and say so. My first marks count. I report how often the two sets agree.
-6. **Compare.** Put three lists side by side: all signals, simple rules only, and the AI checker. Work out what share of all test signals are good. Count how many test companies have at least one good signal.
+6. **Compare.** Put three lists side by side: all signals, simple rules only, and the AI checker. Work out what share of all test signals are good. Count how many test companies have at least one good signal. Record the cost per signal checked and per good signal.
 7. **Time it fairly.** Take 20 extra signals I haven't seen, from companies not used above. Split them at random. Time 10 checked by hand, and 10 checked by the checker plus my review.
 
 ## I'm right if all four happen
