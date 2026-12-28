@@ -47,25 +47,29 @@ Answer "cannot_tell" if it could be either."""
 
 REAL_SIGNAL = {
     "new_leader": """Question: does the text show a new senior procurement leader at this company?
+Real profiles are short. A clear job title is enough: do not ask for more proof than the title and description give.
 Answer "yes" only if the person took the job (not just an interview or a rumor) and one of these is true:
-- they are the head of procurement
-- they are a vice president or higher who leads a major area of buying across the company, such as technology or services
-- they lead the company's buying tools and processes, whatever their title
+- they are the head of procurement: a Chief Procurement Officer, or a vice president or head of procurement, unless the text limits the role to one small area
+- they are a vice president or higher who leads a major area of buying across the company, such as technology, services or corporate functions
+- they lead the company's buying tools, processes, governance or transformation, even if they are a director and not a vice president
 Answer "no" for anyone else, such as a buyer, a category manager or a sourcing manager.
 "proof" must show the person's job.""",
     "public_plan": """Question: does the text show a new public plan by this company to change how it buys?
 Answer "yes" only if the text shows the company is changing how buying works: its process, its tools or who runs it.
 Answer "no" if it is an update on an old plan, a plan only to cut costs, or a deal to buy something.
 "proof" must show the plan.""",
-    "job_ad": """Question: is this a job to choose, set up or improve the company's buying tools?
+    "job_ad": """Question: is it a main part of this job to choose, set up or improve the software or systems the company uses to buy things?
+Buying software means systems for purchase requests, approvals, sourcing, contracts or purchase orders.
+Scorecards, reports, templates, buying strategies and general process improvements are not buying software.
 Look at the work, not only the title.
-Answer "no" if the person would only use a tool, or only buy things.
-"proof" must show that work.""",
+Answer "no" if the person mainly buys, sources, negotiates, or manages suppliers, a category or a buying team.
+Answer "no" if the person only uses the software, or only helps others who run it.
+"proof" must show the work on the software or systems.""",
 }
 
 OWN_BUYING = """Question: does this signal include buying for the company itself, such as software and services?
 Answer "yes" if it covers the whole company's buying, or names things like technology, services, travel or office needs.
-A head of procurement for the whole company counts as "yes" unless the text says the role is limited.
+A head of procurement, or a leader of the company's buying processes, counts as "yes" unless the text says the role is limited.
 Answer "no" if it is only about buying for customers, or only about parts, ingredients or goods for products.
 "proof" must show what the buying covers."""
 
