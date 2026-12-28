@@ -1,6 +1,30 @@
-# Hypothesis: who Zip could call first, and why now
+# Checked sales signals: a project for Zip
 
-## Part 1. Who to call, and why now
+**The problem:** Zip's [sales rep job ad](https://jobs.ashbyhq.com/zip/92a29f76-06f2-4b39-92b4-243642d1da81) says reps start every day from AI signals. If a signal is wrong, the rep calls the wrong company or calls at the wrong time.
+
+**My idea:** check every signal before a rep sees it.
+
+**What I built:**
+
+- **A checker** in Python and Claude. It marks each signal good, bad or not sure, and shows its proof. [See the code](checker).
+- **A Clay workflow** that cleans the data and checks new leaders with similar rules.
+- **Salesforce tasks** for a rep or a reviewer, made from the checked signals.
+
+**What happened in practice:**
+
+| Practice run | Result |
+|---|---|
+| Checker, 26 real signals | Kept all 6 good ones and let 1 bad one through. Simple rules kept 4 and let 6 bad ones through. I had improved the checker after seeing its first mistakes, so this is not proof. |
+| Clay, 8 real leaders | Matched 5 of my 8 marks. It passed 2 bad ones, so it still needs a person. |
+| Salesforce, 5 real companies | 4 call tasks and 2 review tasks. Nobody was contacted. |
+
+**Next:** finish the real test on 50 new companies, then make it run daily.
+
+**Read more:** [strategy](strategy.md) · [test plan](test-plan.md) · [build plan](build-plan.md) · [map of the full flow](https://app.puzzleapp.io/share/14466/checked-signals)
+
+## My hypothesis: who Zip could call first, and why now
+
+### Part 1. Who to call, and why now
 
 **I believe** big companies outside software that are changing how they buy are better to call first than similar companies that show no sign of change.
 
@@ -18,7 +42,7 @@
 
 **I'm wrong if** the companies with a signal do not book more meetings.
 
-## Part 2. Why the signals need a checker
+### Part 2. Why the signals need a checker
 
 Part 1 only works if the signals are right. A bad signal sends a seller to the wrong company, or at the wrong time.
 
