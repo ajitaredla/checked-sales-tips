@@ -51,13 +51,13 @@ This one is made up, to show what goes in and what comes out.
 4. I run both on my practice signals, compare them with the marks I already have, and write down every mistake. AI helped make many of those marks, so a match is not proof.
 5. I improve both. Then I lock the simple rules, the checker's rules, the instructions to the AI and the AI model version before the real test.
 
-**Where this stands (December 27, 2026):** the first version of the script is in the [checker folder](checker). It does not open pages or search for Zip use by itself yet, so I collect that text first and put it in the table. It has not run on real signals yet. The retries and warnings for web pages, below, come with the daily tool.
+**Where this stands (December 27, 2026):** the first version of the script is in the [checker folder](checker). It does not open pages or search for Zip use by itself yet, so I collect that text first and put it in the table. It has run on 26 practice signals, but not on the real test yet. The retries and warnings for web pages, below, come with the daily tool.
 
 ## The biggest problem I hit
 
-In practice I found only four good signals. All four were new leaders, and I confirmed each one on LinkedIn myself. The checker can't open LinkedIn the way I can.
+In my first practice round I found only four good signals. All four were new leaders, and I confirmed each one on LinkedIn myself. I later marked two more new leaders as good. The checker can't open LinkedIn the way I can.
 
-**What broke:** I tried a data service on all four. It got the job titles right, but gave no start dates. With no start date, a new leader fails gate 1. The checker would have missed most of the good signals and failed my own test.
+**What broke:** I tried a data service on the first four. It got the job titles right, but gave no start dates. With no start date, a new leader fails gate 1. The checker would have missed most of the good signals and failed my own test.
 
 **What I changed:** I tried a second service on nine leaders whose dates I had already confirmed by hand. All nine start dates matched, for less than a fifth of a cent each.
 
