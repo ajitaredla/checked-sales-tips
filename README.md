@@ -36,7 +36,7 @@ From a new signal to a sales call. The main parts of steps 2 to 5 are built. [Op
 
 *Two leaders passed the check: call today. One was not sure: a person reviews it first.*
 
-**Next:** finish the real test on 50 new companies, then make it run daily.
+**Next:** finish the real test on 50 new companies. If it passes, make it run daily.
 
 **Read more:** [strategy](strategy.md) · [test plan](test-plan.md) · [build plan](build-plan.md) · [map of the full flow](https://app.puzzleapp.io/share/14466/checked-signals/section/57803)
 
