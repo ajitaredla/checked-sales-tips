@@ -39,7 +39,7 @@ The first line checks the signals. The second compares the checker and the simpl
 
 - All 72 tests pass. They use a pretend AI, so they check my code, not how well Claude reads.
 - I also gave the made-up examples to a fresh Claude, outside the script, without the answers. Put through the gates, its answers matched all 16 marks (17 rows, one repeat). The simple rules matched 9 of 16. I wrote these examples to test my own rules, so they are easier than real signals. This is not proof.
-- I have not run the script with a real key yet, so I don't know the real cost or how it does on real signals.
+- On December 27, 2026, I ran the script with a real key on these made-up examples. It matched all 16 marks and cost $0.0025. I have not run it on real signals yet.
 
 ## What it can't do yet
 
