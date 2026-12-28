@@ -5,7 +5,7 @@ My [strategy](strategy.md) says to buy the tools that find signals and build onl
 I split the work in two, because I don't want to build a whole system before I know the idea works:
 
 - **Part A, the checker.** I build this now, because the [test](test-plan.md) needs it.
-- **Part B, the daily tool.** I build this only if the test passes.
+- **Part B, the daily tool.** I already built the main steps in Clay and Salesforce and ran them on real signals. I build the full daily version only if the test passes.
 
 ## How a signal gets checked
 
@@ -83,7 +83,16 @@ Cheap checks come first. A company on the skip list stops at step 2, before I sp
 
 Then it goes around again. If a checking rule needs to change, I test the new rule on signals people have already marked. I use it only if it works better and a person approves it. The call order is different: I change it only when meeting results show a better order. The AI never changes its own rules. During my test the rules stay locked.
 
-**What I would show:** I have no access to Zip's systems, so I would set up small versions of steps 2, 4 and 5 in a free Salesforce developer account with made-up companies. Steps 6 and 7 stay a plan, because I won't contact real people and I have no real sales results. I would test the Clay and Treg step separately.
+**What I built and ran (December 27, 2026):** I used Clay and my own free Salesforce developer account, with 8 real leaders from 5 of my practice companies.
+
+| Step | What I built | Result |
+|---|---|---|
+| 2. Find company | A search in Salesforce before anything is added | All 5 companies were added once. A name search also showed a different company with a similar name, so the daily version will match on the website address. |
+| 3. Check the signal | A Clay workflow that cleans the data and checks it with similar rules | It matched 5 of my 8 marks and passed 2 bad ones, so a person reviews before any call. |
+| 4. Set urgency | Tasks in Salesforce, using my call order | 4 call tasks and 2 review tasks. Two good signals at one company became one "call today" task. |
+| 5. Write note | A note in each call task | Each one says who to call, why now, the source link and a first question. |
+
+**Still to build:** finding signals every morning, picking the rep and sending the alert. Today I start each step myself. Steps 6 and 7 need a real sales team, so they stay a plan.
 
 ## What keeps it safe
 
