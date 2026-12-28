@@ -88,6 +88,14 @@ description_or: Zip procurement intake, ZipHQ, Zip Coupa, Zip Ariba, Zip Ironcla
 posted_at_max_age_days: 365    status: any    limit: 25
 ```
 
+## What happened while collecting
+
+- **Signals found:** 98, from 31 of the 50 companies. The other 19 had none. 62 are new leaders, 22 are job ads and 14 are news articles.
+- **Repeats removed:** 8. Four were the same job title at the same company (ExxonMobil, PepsiCo, Caterpillar, Autoliv). Four were the same news twice (Kroger, Crown Holdings, Chipotle, Graphic Packaging).
+- **Empty profiles:** 3 leader profiles didn't open after two tries. They stay in the test.
+- **Missing months:** 2 leaders have only a start year. I left them that way.
+- **Missing dates:** 8 news articles lost their printed title and date when the tool copied them. I put them back from the page.
+
 ## The 50 companies
 
 If a tool doesn't know a company by the website below, I use its LinkedIn company page or its name, and write that down.
