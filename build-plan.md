@@ -67,7 +67,7 @@ I also found no good job ad or public plan in practice, so that is where the che
 
 ## Part B: the daily tool
 
-The checker is one step in a bigger flow. This is the whole path, from a signal to a result. You can also [see it as a map](https://app.puzzleapp.io/share/14466/checked-signals). It can take up to 20 seconds to load, then use + to zoom in.
+The checker is one step in a bigger flow. This is the whole path, from a signal to a result. You can also [see it as a map](https://app.puzzleapp.io/share/14466/checked-signals/section/57803). It can take up to 20 seconds to load, then use + to zoom in.
 
 | Step | What happens | How I would do it |
 |---|---|---|

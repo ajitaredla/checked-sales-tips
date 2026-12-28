@@ -18,9 +18,27 @@
 | Clay, 8 real leaders | Matched 5 of my 8 marks. It passed 2 bad ones, so it still needs a person. |
 | Salesforce, 5 real companies | 4 call tasks and 2 review tasks. Nobody was contacted. |
 
+## How it looks
+
+**1. The full flow**
+
+From a new signal to a sales call. The main parts of steps 2 to 5 are built. [Open the map](https://app.puzzleapp.io/share/14466/checked-signals/section/57803)
+
+**2. The check in Clay**
+
+<img src="images/clay-workflow.png" alt="Clay workflow: clean the data, check it with code, then AI reviews the profile only if the first checks pass" width="420">
+
+*Code cleans and checks each signal first. AI reads the profile only if those checks pass, so weak signals cost less.*
+
+**3. The result in Salesforce**
+
+<img src="images/salesforce-tasks.png" alt="Equinix in Salesforce with two tasks: one to call today and one to review" width="450">
+
+*Two leaders passed the check: call today. One was not sure: a person reviews it first.*
+
 **Next:** finish the real test on 50 new companies, then make it run daily.
 
-**Read more:** [strategy](strategy.md) · [test plan](test-plan.md) · [build plan](build-plan.md) · [map of the full flow](https://app.puzzleapp.io/share/14466/checked-signals)
+**Read more:** [strategy](strategy.md) · [test plan](test-plan.md) · [build plan](build-plan.md) · [map of the full flow](https://app.puzzleapp.io/share/14466/checked-signals/section/57803)
 
 ## My hypothesis: who Zip could call first, and why now
 
