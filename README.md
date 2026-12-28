@@ -1,4 +1,4 @@
-# Checked sales signals: a project for Zip
+# Signal QA for Zip
 
 **The problem:** Zip's [sales rep job ad](https://jobs.ashbyhq.com/zip/92a29f76-06f2-4b39-92b4-243642d1da81) says reps start every day from AI signals. If a signal is wrong, the rep calls the wrong company or calls at the wrong time.
 
