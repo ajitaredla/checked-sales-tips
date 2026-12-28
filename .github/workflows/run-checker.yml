@@ -1,0 +1,50 @@
+# Runs the checker on the made-up examples when I press "Run workflow".
+# Real signals never go here, because this project is public.
+name: Run the checker
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: run-checker
+
+defaults:
+  run:
+    shell: bash
+    working-directory: checker
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+
+      - name: Test the code (free)
+        run: python -m pytest -q
+
+      - name: Check the signals (spends up to $1)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python checker.py examples.csv results.csv --budget 1.00 --as-of 2026-12-27 | tee run.txt
+
+      - name: Compare with the marks and write the report
+        if: ${{ !cancelled() && hashFiles('checker/results.csv') != '' }}
+        run: |
+          python compare.py examples.csv results.csv | tee compare.txt
+          { echo '```'; cat run.txt; echo; cat compare.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the results table
+        if: ${{ !cancelled() && hashFiles('checker/results.csv') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results
+          path: checker/results.csv
